@@ -2,9 +2,6 @@
   <picture><source media="(prefers-color-scheme: dark)" srcset="./header.svg" /><source media="(prefers-color-scheme: light)" srcset="./header-light.svg" /><img src="./header.svg" width="100%" alt="" /></picture>
 </p>
 
-<p align="center">
-  <img src="https://lanyard.cnrad.dev/api/1471313815852290158?showDisplayName=true&idleMessage=%3E%2C%3C%20&hideSpotify=true&theme=dark" />
-</p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=heroicheartache&style=for-the-badge&color=blueviolet" alt="Profile Views">
